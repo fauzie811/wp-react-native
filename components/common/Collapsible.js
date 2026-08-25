@@ -6,8 +6,7 @@ import React, {
 } from 'react'
 import {
   Animated,
-  Easing,
-  View
+  Easing
 } from 'react-native'
 import PropTypes from 'prop-types'
 
@@ -23,7 +22,7 @@ export default class Collapsible extends Component {
       PropTypes.string,
       PropTypes.func
     ]),
-    style: View.propTypes.style
+    style: PropTypes.any
   };
 
   static defaultProps = {
